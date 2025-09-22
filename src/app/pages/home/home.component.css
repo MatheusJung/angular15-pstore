@@ -1,5 +1,31 @@
-.home_container{
-    width: 98%;
-    margin:auto;
-    border: 2px solid red ;
+*{
+    justify-content: center;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px; 
+    z-index: 999;
+    box-shadow: 0px 0px 10px  grey;
+    background-color: white;
+}
+
+.home_container{  
+    margin-top: 100px;
+    margin-left: 10px;
+}
+
+.first_cards_row{
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.second_cards_row{  
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
 }

@@ -1,5 +1,6 @@
-.menu-bar_container{
-    border: 2px solid blue ;
+.menu-bar_container {
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
 .menu-bar_top {
@@ -24,9 +25,13 @@
 }
 
 .menu-bar_platform > ul > li > a {
+    font-size: 12px;
     color: gray;
     margin-left: 5px;
     margin-right: 5px;
+}
+.menu-bar_platform > ul > li :hover{
+    color: #0070d1
 }
 
 .menu-bar_user {
@@ -88,7 +93,7 @@
 }
 
 .menu-bar_logo_store > p{
-    font-size: 20px;
+    font-size: 18px;
 }
 
 .menu-bar_store{
@@ -100,15 +105,16 @@
     flex-direction: row;
 }
 
+.menu-bar_store > ul > li > a {
+    color: black;
+    font-size: 18px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
 .menu-bar_store > ul > li :hover{
     background-color: #f2f2f2;
     border-radius: 15px;
     padding: 5px;
 }
 
-.menu-bar_store > ul > li > a {
-    color: black;
-    font-size: 20px;
-    margin-left: 5px;
-    margin-right: 5px;
-}
